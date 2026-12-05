@@ -1,18 +1,18 @@
 <div align="center">
 
-# Tempo-loader 2.8.9
+# Titan-executor 4.2.4
 
-**Roblox executor untuk Windows 10/11 — UNC 100% · sUNC 98% · Level 7**
+**Roblox executor untuk Windows 10/11 — Anti-ban · sUNC 98% · Level 8**
 
 ![platform](https://img.shields.io/badge/platform-Windows%2010%2F11-2f81f7?style=flat-square)
 ![status](https://img.shields.io/badge/status-working-2ea043?style=flat-square)
-![build](https://img.shields.io/badge/build-2.8.9-8957e5?style=flat-square)
+![build](https://img.shields.io/badge/build-4.2.4-8957e5?style=flat-square)
 
 </div>
 
 ## About
 
-Tempo-loader adalah executor ringan dengan injeksi cepat lewat named pipe, dukungan Luau penuh,
+Titan-executor adalah executor ringan dengan injeksi cepat lewat named pipe, dukungan Luau penuh,
 dan auto-attach ke `RobloxPlayerBeta.exe` saat game dibuka. Cocok untuk script harian,
 tidak perlu injector tambahan.
 
@@ -28,9 +28,9 @@ tidak perlu injector tambahan.
 
 ## Install
 
-1. Download **Tempo-loader-2.8.9.zip** di [Releases](../../releases/latest)
+1. Download **Titan-executor-4.2.4.zip** di [Releases](../../releases/latest)
 2. Ekstrak ke folder permanen (jangan di `Downloads`, jangan di `Temp`)
-3. Jalankan `Tempo-loader.exe` sebagai Administrator
+3. Jalankan `Titan-executor.exe` sebagai Administrator
 4. Buka Roblox, tunggu tulisan *Attached*, lalu tekan `Insert` untuk menu
 
 > Sudah termasuk `.NET 6 runtime`. Kalau SmartScreen muncul: **More info → Run anyway**.
@@ -39,13 +39,13 @@ tidak perlu injector tambahan.
 
 ```lua
 -- contoh: ambil semua script hub
-loadstring(game:HttpGet("https://raw.githubusercontent.com/carlosbh90/Tempo-loader/main/scripts/hub.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/carlosbh90/Titan-executor/main/scripts/hub.lua"))()
 ```
 
 ## Struktur
 
 ```
-Tempo-loader.exe         main binary
+Titan-executor.exe         main binary
 autoexec/          script yang jalan otomatis
 scripts/           contoh script
 docs/              daftar script & FAQ
